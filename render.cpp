@@ -16,7 +16,7 @@ void render(Camera& camera, vector<HitBox*> objects){
             }
         }
     }
-    for(int i = 0; i< res.size() +2; i++){
+    for(int i = 0; i< res[0].size() +2; i++){
         cout << "@";
     }
     cout << "\n";
@@ -29,7 +29,7 @@ void render(Camera& camera, vector<HitBox*> objects){
         cout << "@";
         cout << "\n";
     }
-    for(int i = 0; i< res.size() +2; i++){
+    for(int i = 0; i< res[0].size() +2; i++){
         cout << "@";
     }
     cout << "\n";
